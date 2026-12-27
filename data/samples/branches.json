@@ -5,5 +5,5 @@
   "phone": "+77172551020",
   "address": { "street": "Kabanbay Batyr Ave 119", "district": "Esil" },
   "hours": { "open": "07:00", "close": "23:00" },
-  "stats": { "totalCars": 45, "availableCars": 18 }
+  "stats": { "totalCars": 40, "availableCars": 18 }
 }

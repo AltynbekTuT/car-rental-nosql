@@ -7,8 +7,6 @@
   "customer": { "_id": { "$oid": "676e30000000000000000501" }, "fullName": "Nurlan Akhmetov", "phone": "+77014428899" },
   "startDate": { "$date": "2026-12-28T10:00:00Z" },
   "endDate": { "$date": "2026-12-30T10:00:00Z" },
-  "startKm": 42500,
-  "endKm": null,
   "totalPrice": 56000,
   "status": "booked",
   "paymentStatus": "paid"

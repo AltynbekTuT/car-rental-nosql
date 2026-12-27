@@ -12,6 +12,13 @@
   "branch": { "_id": { "$oid": "676e10000000000000000001" }, "name": "Astana Airport Branch", "city": "Astana" },
   "nextServiceDueKm": 50000,
   "lastServiceDate": { "$date": "2026-10-15T09:00:00Z" },
+  "bookedPeriods": [
+    {
+      "rentalId": { "$oid": "676e40000000000000000901" },
+      "from": { "$date": "2026-12-28T10:00:00Z" },
+      "to": { "$date": "2026-12-30T10:00:00Z" }
+    }
+  ],
   "recentMaintenance": [
     {
       "serviceDate": { "$date": "2026-10-15T09:00:00Z" },
