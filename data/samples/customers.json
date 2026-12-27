@@ -1,0 +1,9 @@
+{
+  "_id": { "$oid": "676e30000000000000000501" },
+  "fullName": "Nurlan Akhmetov",
+  "email": "n.akhmetov@mail.kz",
+  "phone": "+77014428899",
+  "license": { "number": "KZ8841209", "expiryDate": { "$date": "2031-05-20T00:00:00Z" } },
+  "registeredAt": { "$date": "2026-06-12T10:30:00Z" },
+  "totalRentals": 4
+}

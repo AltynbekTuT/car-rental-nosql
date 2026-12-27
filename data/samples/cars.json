@@ -1,0 +1,23 @@
+{
+  "_id": { "$oid": "676e20000000000000000101" },
+  "plateNumber": "012ABC01",
+  "make": "Toyota",
+  "model": "Camry",
+  "class": "sedan",
+  "dailyRate": 28000,
+  "mileageKm": 42500,
+  "status": "available",
+  "specs": { "transmission": "automatic", "fuelType": "petrol", "seats": 5, "year": 2024 },
+  "branchId": { "$oid": "676e10000000000000000001" },
+  "branch": { "_id": { "$oid": "676e10000000000000000001" }, "name": "Astana Airport Branch", "city": "Astana" },
+  "nextServiceDueKm": 50000,
+  "lastServiceDate": { "$date": "2026-10-15T09:00:00Z" },
+  "recentMaintenance": [
+    {
+      "serviceDate": { "$date": "2026-10-15T09:00:00Z" },
+      "type": "scheduled",
+      "summary": "Oil and filter change",
+      "cost": 35000
+    }
+  ]
+}

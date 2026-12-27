@@ -1,0 +1,9 @@
+{
+  "_id": { "$oid": "676e50000000000000000301" },
+  "carId": { "$oid": "676e20000000000000000101" },
+  "serviceDate": { "$date": "2026-10-15T09:00:00Z" },
+  "type": "scheduled",
+  "description": "Engine oil, oil filter, and cabin filter replacement",
+  "cost": 35000,
+  "mileageAtService": 42000
+}

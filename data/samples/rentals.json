@@ -1,0 +1,15 @@
+{
+  "_id": { "$oid": "676e40000000000000000901" },
+  "carId": { "$oid": "676e20000000000000000101" },
+  "customerId": { "$oid": "676e30000000000000000501" },
+  "branchId": { "$oid": "676e10000000000000000001" },
+  "car": { "_id": { "$oid": "676e20000000000000000101" }, "plateNumber": "012ABC01", "makeModel": "Toyota Camry" },
+  "customer": { "_id": { "$oid": "676e30000000000000000501" }, "fullName": "Nurlan Akhmetov", "phone": "+77014428899" },
+  "startDate": { "$date": "2026-12-28T10:00:00Z" },
+  "endDate": { "$date": "2026-12-30T10:00:00Z" },
+  "startKm": 42500,
+  "endKm": null,
+  "totalPrice": 56000,
+  "status": "booked",
+  "paymentStatus": "paid"
+}
